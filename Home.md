@@ -13,7 +13,13 @@ Goomwwm is an X11 window manager implemented in C as a cleanroom software projec
 * Try to fix the Alt-Tab problem.
 * Use the Windows key (Mod4, Super) for all key combos. As OSX uses Cmd.
 
-## Window Move/Resize with Keyboard
+## Observations:
+
+* Various X11 window managers (or full desktop environments) can do some of the above, but there seem to always be quirks or outright bugs. wmctrl helps.
+* MS Windows has always been able to tile windows, but it needs mouse interaction and is fairly inflexible.
+* Apple OSX has intelligent window placement, but maximize/minimize is inconsistent across different apps.
+
+## Thoughts: Window Move/Resize with Keyboard
 
 * Divide the screen into a virtual 3x3 grid.
 * MODKEY + Left/Right/Up/Down moves active window in the 3x3 grid.
@@ -26,15 +32,6 @@ Goomwwm is an X11 window manager implemented in C as a cleanroom software projec
 * MODKEY + Home/End increase only height increments. MODKEY + Insert/Delete do width.
 * EWMH _NET_WM_STATE_MAXIMIZED_HORZ and _VERT supported.
 * Size increments and controls allow many combinations and layouts for "tiling".
-
-## Thoughts: Virtual Desktops
-
-Virtual desktops exists to help the user manage multiple, separate tasks. Are they still a good idea, or can we do something better?
-
-* Modern apps are good at MDI, tabs, and tiling, even terminals (eg, Yakuake).
-* Splitting tasks over multiple desktops means the user has more to remember.
-* Possibly virtual desktops are a merely a symptom of poor window switching options?
-* Tags instead of desktops should be reviewed. Eg, dwm and friends.
 
 ## Thoughts: Window Switching
 
@@ -62,6 +59,15 @@ MODKEY + Tab could show a list of windows in most-recently-used order. Similar t
 * Showing: Icon, WM_CLASS, and full title.
 * Searchable by WM_CLASS or title.
 * Vertical list is easier to read quickly.
+
+## Thoughts: Virtual Desktops
+
+Virtual desktops exists to help the user manage multiple, separate tasks. Are they still a good idea, or can we do something better?
+
+* Modern apps are good at MDI, tabs, and tiling, even terminals (eg, Yakuake).
+* Splitting tasks over multiple desktops means the user has more to remember.
+* Possibly virtual desktops are a merely a symptom of poor window switching options?
+* Tags instead of desktops should be reviewed. Eg, dwm and friends.
 
 ## License
 
