@@ -12,7 +12,7 @@ Goomwwm is an X11 window manager implemented in C as a cleanroom software projec
 * Fix the generally prevalent Alt-Tab window switching problem.
 * POSSIBILITY: Avoid going down the virtual desktop route?
 
-## Observations:
+## Observations on Window Managers:
 
 * Various X11 window managers (or full desktop environments) can do some of the above, but there seem to always be quirks or outright bugs (wmctrl helps). The tiling window managers all have fairly strict designs that each appeal to a small group but never the masses (this is not necessarily bad?)
 * MS Windows has always been able to tile windows, but it needs mouse interaction and is fairly inflexible without third-party tools.
