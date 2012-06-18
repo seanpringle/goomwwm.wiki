@@ -1,4 +1,5 @@
-## Get out of my way, Window Manager!
+
+_Get out of my way, Window Manager!_
 
 Goomwwm is an X11 window manager implemented in C as a cleanroom software project.
 
