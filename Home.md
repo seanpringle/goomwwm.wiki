@@ -36,6 +36,8 @@ The size increments plus controls allow many combinations and layouts for "tilin
 
 ## Thoughts: Window Move/Resize with Mouse
 
+Pretty standard fair. As we're minimalist for now with no title bars to grab, need a MODKEY:
+
 * MODKEY + Button1 moves window.
 * MODKEY + Button3 resizes window.
 * Windows snap to screen edges (maybe other windows too?)
