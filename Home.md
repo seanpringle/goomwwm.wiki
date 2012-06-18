@@ -60,24 +60,30 @@ Window switching should be fast, easy, and automatic. Anything that interrupts t
 
 #### Commonly Used Windows
 
-MODKEY + <number> could search for a user-supplied application name as a case insensitive search of WM_CLASS, binary name, window title. If found, raise and focus. If not found, start the app.
+MODKEY + Number(0-9) uses a user-supplied application name for a case-insensitive search of WM_CLASS, binary name, and window title. If found, raise and focus. If not found, start the app.
+
+* Command line example: -1 chromium -2 firefox -3 thunar -4 pidgin
+
+This seems to work fine with most modern apps that set WM_CLASS nicely, and/or add their name to the end of window titles.
 
 #### General Window Switcher
 
-MODKEY + Tab could show a list of windows in most-recently-used order. Similar to traditional Alt-Tab, but:
+MODKEY + Tab could shows a list of windows in most-recently-used order. Similar to traditional Alt-Tab, but:
 
 * Showing: Icon, WM_CLASS, and full title.
 * Searchable by WM_CLASS or title.
 * Vertical list is easier to read quickly.
 
+For starters, use a vertical dmenu-driven list.
+
 ## Thoughts: Virtual Desktops
 
-Virtual desktops exists to help the user manage multiple, separate tasks. Are they still a good idea, or can we do something better?
+Virtual desktops exist to help the user manage multiple, separate tasks. Are they still a good idea, or can we do something better?
 
 * Modern apps are good at MDI, tabs, and tiling, even terminals (eg, Yakuake).
-* Splitting tasks over multiple desktops means the user has more to remember.
+* Splitting tasks over multiple desktops means the user has more to remember, and forget.
 * Possibly virtual desktops are a merely a symptom of poor window switching options?
-* Tags instead of desktops should be reviewed. Eg, dwm and friends.
+* Using tags instead of desktops should be reviewed. Eg, dwm and friends.
 
 ## License
 
