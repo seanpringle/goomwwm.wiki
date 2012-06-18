@@ -6,7 +6,7 @@ Goomwwm is an X11 window manager implemented in C as a cleanroom software projec
 
 * Fast, lightweight, stateless, minimally decorated, Xinerama-aware, EWMH wherever possible.
 * Normal window stacking mode with mouse support: move/resize, click-to-focus.
-* **Keyboard-driven on-demand window tiling.**
+* **Keyboard-driven window move/resize with pseudo-tiling.**
 * Use the Windows key (Mod4, Super) for all key combos. As OSX uses Cmd.
 * **Smart window placement, enough that window move/resize is simply intuitive.**
 * Fix the generally prevalent Alt-Tab window switching problem.
