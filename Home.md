@@ -1,29 +1,24 @@
-
-_Get out of my way, Window Manager!_
+goomwwm: _Get out of my way, Window Manager!_
 
 Goomwwm is an X11 window manager implemented in C as a cleanroom software project.
 
 ## Aims:
 
-* Normal window stacking mode with normal mouse support.
-* Keyboard-driven on-demand window tiling with smart placement.
 * Fast, lightweight, stateless, minimally decorated, Xinerama-aware.
+* Normal window stacking mode with normal mouse support.
+* Keyboard-driven on-demand window tiling.
+* Smart window placement, enough that window move/resize is simply intuitive.
 * EWMH support where ever possible.
 * Avoid going down the virtual desktop route.
 * Try to fix the Alt-Tab problem.
+* Use the Windows key (Mod4, Super) for all key combos. As OSX uses Cmd.
 
 ## Thoughts: Virtual Desktops
 
 Virtual desktops exists to help the user manage multiple, separate tasks. Are they still a good idea, or can we do something better?
 
-Arguments against:
-
-* Modern apps are good at MDI, tabs, and tiling, even terminals (eg, see Yakuake).
+* Modern apps are good at MDI, tabs, and tiling, even terminals (eg, Yakuake).
 * Splitting tasks over multiple desktops means the user has more to remember.
-* Virtual Desktops don't seem to be aimed at "muscle memory" usage (maybe that's unfair?)
-
-Questions to answer:
-
 * Possibly virtual desktops are a merely a symptom of poor window switching options?
 * Tags instead of desktops should be reviewed. Eg, dwm and friends.
 
@@ -31,12 +26,28 @@ Questions to answer:
 
 Window switching should be fast, easy, and automatic. Anything that interrupts the user's thought processes is bad. Muscle-memory solutions seem good?
 
-Discussion:
+* Traditional Alt-Tab switching in most-recently-used order is only useful for the top two windows.
+* OSX Expose is not the final answer, as it is not a muscle-memory solution.
+* Gnome-shell/Unity solutions fit somewhere between the above.
+
+### Discussion:
 
 * http://www.azarask.in/blog/post/solving-the-alt-tab-problem/
 * http://cornercases.wordpress.com/2012/05/17/alt-backtick-is-awful/
 
+### Ideas: 
 
+#### Commonly Used Windows
+
+MODKEY + <number> could search for a user-supplied application name as a case insensitive search of WM_CLASS, binary name, window title. If found, raise and focus. If not found, start the app.
+
+#### General Window Switcher
+
+MODKEY + Tab could show a list of windows in most-recently-used order. Similar to traditional Alt-Tab, but:
+
+* Showing: Icon, WM_CLASS, and full title.
+* Searchable by WM_CLASS or title.
+* Vertical list is easier to read quickly.
 
 ## License
 
