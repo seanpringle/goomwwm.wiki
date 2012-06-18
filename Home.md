@@ -78,6 +78,9 @@ MODKEY + Tab could shows a list of windows in most-recently-used order. Similar 
 
 For starters, use a vertical dmenu-driven list.
 
+* http://code.google.com/p/superswitcher/ was a good idea, but it has bugs.
+* http://www.ntwind.com/software/vistaswitcher.html is a nice design.
+
 ## Thoughts: Virtual Desktops
 
 Virtual desktops exist to help the user manage multiple, separate tasks. Are they still a good idea, or can we do something better?
