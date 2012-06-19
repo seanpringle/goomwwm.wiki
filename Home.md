@@ -25,7 +25,7 @@ Goomwwm is an X11 window manager implemented in C as a cleanroom software projec
 * Window base sizes are:
     * 1/9th of screen, 1/3 width, 1/3 height
     * 1/4th of screen, 1/2 width, 1/2 height
-    * 4/9th of screen, 2/3 width, 2/4 height
+    * 4/9th of screen, 2/3 width, 2/3 height
     * Full screen
     * (... or any size when using mouse.)
 * MODKEY + PageUp/PageDown increase and decrease window size through above increments.
