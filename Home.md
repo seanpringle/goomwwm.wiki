@@ -10,7 +10,7 @@ Goomwwm is an X11 window manager implemented in C as a cleanroom software projec
 * Use the Windows key (Mod4, Super) for all key combos. As OSX uses Cmd.
 * **Smart window placement, enough that window move/resize is simply intuitive.**
 * Fix the generally prevalent Alt-Tab window switching problem.
-* POSSIBILITY: Avoid going down the virtual desktop route?
+* Use tags instead of virtual desktops, but support EWMH for the latter where possible.
 
 ## Observations on Window Managers:
 
@@ -81,15 +81,6 @@ For starters, use a vertical dmenu-driven list.
 
 * http://code.google.com/p/superswitcher/ was a good idea, but it has bugs.
 * http://www.ntwind.com/software/vistaswitcher.html is a nice design.
-
-## Thoughts: Virtual Desktops
-
-Virtual desktops exist to help the user manage multiple, separate tasks. Are they still a good idea, or can we do something better?
-
-* Modern apps are good at MDI, tabs, and tiling, even terminals (eg, Yakuake).
-* Splitting tasks over multiple desktops means the user has more to remember, and forget.
-* Possibly virtual desktops are a merely a symptom of poor window switching options?
-* Using tags instead of desktops should be reviewed. Eg, dwm and friends.
 
 ## License
 
