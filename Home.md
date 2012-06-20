@@ -10,7 +10,7 @@ Goomwwm is an X11 window manager implemented in C as a cleanroom software projec
 * Use the Windows key (Mod4, Super) for all key combos. As OSX uses Cmd.
 * **Smart window placement, enough that window move/resize is simply intuitive.**
 * Fix the generally prevalent Alt-Tab window switching problem.
-* Use tags instead of virtual desktops, but support EWMH for the latter where possible.
+* Use tags instead of virtual desktops, but pretend the latter when possible for EWMH.
 
 ## Observations on Window Managers:
 
