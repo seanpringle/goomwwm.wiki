@@ -31,6 +31,7 @@ Goomwwm is an X11 window manager implemented in C as a cleanroom software projec
     * (... or any size at all when using mouse.)
 * MODKEY + PageUp/PageDown increase and decrease window size through above increments.
 * MODKEY + Home/End increase only height increments. MODKEY + Insert/Delete do width.
+* MODKEY + Enter expands a window to fill surrounding space.
 * EWMH _NET_WM_STATE_MAXIMIZED_HORZ and _VERT supported.
 
 The keyboard-driven window sizes plus various controls allow many combinations and layouts for "tiling", while remaining a stacking/floating window manager.
