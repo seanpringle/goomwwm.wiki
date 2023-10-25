@@ -1,6 +1,3 @@
-Goomwwm: Tutorial
-=================
-
 *   [First Steps](#start)
 *   [The Default Screen](#defaultscreen)
 *   [Launching an Application](#launching)
