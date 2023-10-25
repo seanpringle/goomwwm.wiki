@@ -26,7 +26,7 @@ First Steps
 -----------
 
 *   Make sure [dmenu](http://tools.suckless.org/dmenu) is installed (many Linux distros have a package).
-*   Decide how to [start goomwwm](start) on your system.
+*   Decide how to [start goomwwm](Starting-Goomwwm) on your system.
 
 Below, we will refer to the **Mod** key. By default, this means Mod4 which is usually the left Windows key. When we say **Mod-key**, it means first press and hold down **Mod**, then press **key**, then release both.
 
