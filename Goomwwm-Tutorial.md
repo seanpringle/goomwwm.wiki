@@ -81,7 +81,7 @@ Obviously you can use the mouse to click on any window to activate and raise it,
 
 You're also free to use your favourite EWMH-friendly panel, dock, or taskbar. These should work normally with goomwwm.
 
-> For yet more window switching options, see the [man page](manpage), specifially, the **\-1** through **\-9** command line options.
+> For yet more window switching options, see the [man page](Man-Page), specifially, the **\-1** through **\-9** command line options.
 
 Moving Windows
 --------------
@@ -258,7 +258,7 @@ The equivalent config file would be:
     2 konsole
     
 
-For all possible options and arguments, see the [man page](manpage).
+For all possible options and arguments, see the [man page](Man-Page).
 
 Window Rules
 ------------
@@ -295,7 +295,7 @@ Rules match windows based on WM\_CLASS, application name, or window title.
     goomwwm -rule "xfce4-notifyd ignore"
     
 
-See the [man page](manpage) for a list of all available rules.
+See the [man page](Man-Page) for a list of all available rules.
 
 Sloppy Focus
 ------------
@@ -316,4 +316,4 @@ There is also a variant to limit focus change to the current tag:
     goomwwm -focusmode sloppytag
     
 
-To customize this behavior further, see the [man page](manpage).
+To customize this behavior further, see the [man page](Man-Page).
